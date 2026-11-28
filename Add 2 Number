@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main()
+{ 
+  int x,y,ans;
+  printf("Enter two values");
+  scanf("%d%d",&x,&y);
+  ans=x+y;
+  printf("Addition is %d",ans);
+}
